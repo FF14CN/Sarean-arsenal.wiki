@@ -11,7 +11,7 @@
 
 # 使用教程
 阅读本教程前，已默认您有基本的Python编程能力和基本的信息检索能力。
-使用本组件前，请现在`config.ini`的`[RisingStones]`章节配置好信息。
+使用本组件前，请在`config.ini`的`[RisingStones]`章节配置好信息。
 
 ```ini
 rs_cookies =   
