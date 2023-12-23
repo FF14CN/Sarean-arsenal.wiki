@@ -1,5 +1,5 @@
 # 盛趣积分商城 SQMall
-本项目[盛趣积分商城组件](https://qu.sdo.com/personal-center?merchantId=1#pointsindex-1)当前已封装以下功能:
+本项目[盛趣积分商城](https://qu.sdo.com/personal-center?merchantId=1#pointsindex-1)组件当前已封装以下功能:
 - [x] 登录积分商城
 - [x] 积分商城签到
 - [x] 积分商城余额查询
