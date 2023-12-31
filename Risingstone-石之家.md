@@ -52,6 +52,21 @@ from Utility.risingStones import signIn as rs_signin
 rs_signin.rs_signin(cookies))
 ```
 
+## 获取用户信息
+```python
+from Utility.risingStones import getUUIDUserInfo as rs_userinfo
+rs_userinfo.get_rs_userinfo(cookies,uuid)
+# or
+from Utility.risingStones import getUserInfo as rs_userinfo
+rs_userinfo.get_rs_userinfo(cookies)
+```
+
+## 检查房屋状态
+```python
+from Utility.risingStones import houseStatusChecker as hsc
+hsc.house_status_checker(user_info)
+```
+
 ## 2023石之家迎新活动[盖章、领奖]
 ```python
 from Utility.risingStones import risingStonesLaunchActivity as rsla
