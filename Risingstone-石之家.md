@@ -9,7 +9,7 @@
 - [X] 检查房屋状态
 
 特殊活动与页面支持：
-- [X] 2023石之家迎新活动[盖章、领奖] [活动页面](https://ff14risingstones.web.sdo.com/project/ffstoneonline/pc/index.html#/index)
+- [X] [已过期] ~~2023石之家迎新活动[盖章、领奖] [活动页面](https://ff14risingstones.web.sdo.com/project/ffstoneonline/pc/index.html#/index)~~
 
 # 使用教程
 阅读本教程前，已默认您有基本的Python编程能力和基本的信息检索能力。
@@ -69,7 +69,7 @@ from Utility.risingStones import houseStatusChecker as hsc
 hsc.house_status_checker(user_info)
 ```
 
-## 2023石之家迎新活动[盖章、领奖]
+## [已过期] ~~2023石之家迎新活动[盖章、领奖]~~
 ```python
 from Utility.risingStones import risingStonesLaunchActivity as rsla
 rsla.run()
