@@ -69,6 +69,12 @@ from Utility.risingStones import houseStatusChecker as hsc
 hsc.house_status_checker(user_info)
 ```
 
+## 获取签到奖励
+```python
+from Utility.risingStones import getSignReward as getSignReward
+getSignReward.getReward(cookies)
+```
+
 ## [已过期] ~~2023石之家迎新活动[盖章、领奖]~~
 ```python
 from Utility.risingStones import risingStonesLaunchActivity as rsla
