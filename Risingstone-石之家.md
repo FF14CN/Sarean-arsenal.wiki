@@ -7,6 +7,7 @@
 - [X] 签到
 - [X] 获取用户信息
 - [X] 检查房屋状态
+- [X] 获取签到奖励
 
 特殊活动与页面支持：
 - [X] [已过期] ~~2023石之家迎新活动[盖章、领奖] [活动页面](https://ff14risingstones.web.sdo.com/project/ffstoneonline/pc/index.html#/index)~~
