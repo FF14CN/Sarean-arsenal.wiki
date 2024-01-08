@@ -1,1 +1,1 @@
-Welcome to the FF14AutoSign wiki!
+欢迎来到萨雷安军火库，看不懂的请多阅读wiki，实在有问题可以发ISSUE
