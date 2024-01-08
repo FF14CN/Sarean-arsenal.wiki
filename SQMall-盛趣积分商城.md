@@ -6,13 +6,10 @@
 
 ## 重要说明
 **基于手机叨鱼运行，可能在使用过程中会涉及一些敏感参数 极小概率引发你已登录设备掉线**    
-**默认每日签到时间为每日21点，建议按照下面的教程配置消息推送**
+**建议按照下面的教程配置消息推送**
 
-## 使用教程
-1. 下载 [Releases](https://github.com/KuLiPoi/FF14AutoSign/releases) 中已打包好的最新版文件
-2. 进入项目根目录
-3. 安装依赖库 ```pip -r requirements.txt```
-4. 打开抓包软件 抓取必须的重要参数
+## 使用教程`
+1. 打开抓包软件 抓取必须的重要参数
     1. IOS端  
        1. 从Appstore下载Stream软件，免费的
        2. 打开叨鱼，打开Stream，启动抓包
@@ -34,11 +31,7 @@
        show_username: 138****1234 
        USERSESSID: DY_123U823R45FGH52123FR123F312312123VVE1234VOP098
        ```
-5. 将上述参数保存到```config.ini```中，上述没提到的参数**无需改动**。
-6. 如需启用消息推送，请参考[如何开启消息推送](https://github.com/KuLiPoi/FF14AutoSign/tree/main/Utility/Notifications)进行设置。
-7. 运行本项目 ```python .\main.py```
-
-## License
-
-[With AFL - 3.0](https://github.com/AmarokIce/PineappleDelight/blob/master/LICENSE)  
-[Pineapple LICENSE](https://github.com/AmarokIce/PineappleDelight/blob/master/LICENSE.txt) 
+2. 将```config.ini```中的```Modeles-sqMallTask```设置为```True```
+3. 将上述参数保存到```config.ini```中，上述没提到的参数**无需改动**。
+4. 如需启用消息推送，请参考[如何开启消息推送](https://github.com/KuLiPoi/FF14AutoSign/tree/main/Utility/Notifications)进行设置。
+5. 保存并运行```run.py```
