@@ -13,6 +13,9 @@
 - [X] [已过期] ~~2023石之家迎新活动[盖章、领奖] [活动页面](https://ff14risingstones.web.sdo.com/project/ffstoneonline/pc/index.html#/index)~~
 
 # 使用教程
+
+**release 2.1.1 石之家已经并入叨鱼 config中已经移除相关参数 以下教程仅供鉴赏，无需填入。**
+
 阅读本教程前，已默认您有基本的Python编程能力和基本的信息检索能力。
 使用本组件前，请在`config.ini`的`[RisingStones]`章节配置好信息。
 
